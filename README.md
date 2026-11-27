@@ -4,7 +4,7 @@ Print profiles for the BambuLab A1 Mini.
 Check releases for the latest uploads.
 
 ## Miniature Printing
-This profile has been created specifically for FDM miniature printing. It requires a 0.2mm nozzle and applies custom print settings across most variables in Bambu Studio. I recommend using a smooth PEI sheet and Bambu Matte PLA for the best results.
+This profile has been created specifically for FDM miniature printing. It requires a 0.2mm nozzle, inherits from the BBM 0.06mm profile and applies custom print settings across several variables in Bambu Studio. I recommend using a smooth PEI sheet and Bambu Matte PLA for the best results.
 
 <img width="4032" height="3024" alt="Buer_Games_Miniatures" src="https://github.com/user-attachments/assets/cf0184fb-ab40-430f-8096-5557b0e0775e" />
 
