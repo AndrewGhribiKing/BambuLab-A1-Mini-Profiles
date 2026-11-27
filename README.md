@@ -19,9 +19,9 @@ Achieve high-fidelity FDM output without relying on resin-style supports or exte
 2.   Use a smooth PEI plate
 3.   Print time optimisation has not been a consideration for this profile
 4.   Even with the slower print head speeds, single minis can get wispy.
-    1. Printing multiple minis at a time appears to help.
-5. Consider priming followed by a coat of Army Painter SpeedPaint before basecoating.
-    1. The same reason people avoid SpeedPaints (or alt versions) for FDM printing is that they can emphasise layer lines as the pigments settle in the crevices. We can leverage this to fill in any small gaps that remain after priming. Sometimes the problem is also the solution when you view it from a different perspective.
+     1. Printing multiple minis at a time appears to help.
+6. Consider priming followed by a coat of Army Painter SpeedPaint before basecoating.
+    1. The same reason people avoid SpeedPaints (or alt versions) for FDM printing is that they can emphasise layer lines as the pigments settle in the crevices. We can leverage this to fill in any small gaps that remain after priming.
 #### Developments
 1. I am currently working on achieving better support settings
 2. I am testing other filaments
